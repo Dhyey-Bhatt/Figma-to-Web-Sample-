@@ -1,0 +1,29 @@
+.quote-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 48px 8px 22px;   /* extra right space for circle */
+  background: #EE741D;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-family: inherit;
+}
+
+/* round arrow circle */
+.quote-btn::after {
+  content: "→";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translate(50%, -50%); /* push circle out of pill */
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #EE741D;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
